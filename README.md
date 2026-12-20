@@ -1,14 +1,16 @@
-# Coach Video Lite · Tennis
+# Pipo Tennis analyzer
 
 Apri un video sul tuo dispositivo, rivedi l’impatto e scegli un consiglio da provare in campo. Puoi anche esplorare le guide animate e guardare esempi dei campioni.
 
-### Scarica
+### [Apri la web app su telefono o PC](https://leocity.github.io/coach-video-lite/)
 
-**[Android · Scarica l’app (.apk)](https://github.com/leocity/coach-video-lite/releases/latest/download/Coach-Video-Lite.apk)**  
-Android 9 o successivo, con Android System WebView aggiornato. Apri il file scaricato. Se Android lo richiede, autorizza temporaneamente l’installazione da quella sorgente. Per gli aggiornamenti usa lo stesso link.
+Per avere l’ultima versione senza scaricare pacchetti, apri il link con Chrome o Edge aggiornato. Puoi installarla dal menu del browser. La prima volta attendi **Disponibile offline**. Le versioni successive si preparano in automatico e si attivano alla riapertura dopo aver chiuso tutte le schede dell’app.
 
-**[PC · Scarica la versione portatile (.zip)](https://github.com/leocity/coach-video-lite/releases/latest/download/Coach-Video-Lite-PC.zip)**  
-Estrai lo ZIP e apri **Coach-Video-Lite.html** con Chrome o Edge aggiornato. Funziona anche senza connessione e senza installare programmi aggiuntivi.
+**[Android · Scarica l’APK](https://github.com/leocity/coach-video-lite/releases/latest/download/Pipo-Tennis-analyzer.apk)**  
+Android 9 o successivo, con Android System WebView aggiornato. Se hai Coach Video Lite 1.0, installa una volta il nuovo APK sopra quello precedente. Dalla 1.1 l’app controlla GitHub all’avvio, scarica gli aggiornamenti e verifica firma e integrità. Android chiede la conferma prima di installare. Puoi anche premere **Aggiornamenti** in fondo alla pagina.
+
+**[PC · Scarica lo ZIP](https://github.com/leocity/coach-video-lite/releases/latest/download/Pipo-Tennis-analyzer-PC.zip)**  
+Estrai lo ZIP e apri **Pipo-Tennis-analyzer.html** con Chrome o Edge aggiornato. Il file funziona offline. Se trova un aggiornamento, mostra il link per scaricarlo.
 
 ### Dal video al consiglio
 
@@ -16,7 +18,19 @@ Estrai lo ZIP e apri **Coach-Video-Lite.html** con Chrome o Edge aggiornato. Fun
 2. Scegli **Analizza un video**. Indica inquadratura e braccio dominante. Se il video è già rallentato, imposta il fattore in **Taglio e rallentamento**.
 3. Tocca **Ottieni i consigli**. In automatico, conferma il colpo proposto o scegline uno. Per volée, smash e spostamenti seleziona direttamente il gesto.
 4. Verifica che lo scheletro segua il giocatore giusto. Se riconosci il contatto in un altro fotogramma, fermati lì e premi **Impatto qui**.
-5. Tocca la miniatura di un consiglio per rivedere il momento a cui si riferisce. **Confronta con animazione** compare quando ci sono almeno due fasi in ordine, incluso l’impatto per i colpi.
+5. Tocca una fase per rivedere il fotogramma e leggere cosa osservare e cosa provare. **Guida 3D** si attiva quando ci sono almeno due fasi in ordine, incluso l’impatto per i colpi.
+
+### Confronta due video
+
+Il tuo gesto è **A**. Tocca **Campioni** per affiancargli uno dei 15 filmati o inserire un link YouTube. Con **Video B** puoi invece scegliere un secondo file sul dispositivo, anche offline.
+
+1. In B trova un gesto simile e metti in pausa sul contatto. Premi **Abbina impatto**.
+2. Muovi il cursore di A: B segue il riferimento. Se B è già al rallentatore, imposta il suo fattore.
+3. Per adattare il ritmo, premi **Sblocca B / aggiungi fase**. Scegli un’altra fase, fermati sul momento corrispondente in B e abbinala. Puoi ripetere per altre fasi. YouTube può arrotondare o ritardare gli spostamenti; per controlli fini usa due file locali.
+
+### Esercizi
+
+Apri **Esercizi in campo e a casa** dalla home o dalla fase che stai rivedendo. Scegli il colpo, il luogo e l’esercizio. Tocca i tre passaggi per vedere lo schema sul campo o la posizione 3D. Le ripetizioni sono proposte indicative. Parti lentamente, lascia spazio libero e interrompi in caso di dolore.
 
 ### Come interpretare il risultato
 
@@ -26,13 +40,13 @@ Le sette animazioni sono schemi originali con tempi dilatati. In confronto si al
 
 ### Guide e campioni
 
-Puoi aprire le guide anche senza caricare un video. Scegli il colpo, avvia la demo e prova la pausa automatica all’impatto. Per cambiare prospettiva tocca **Di lato**, **45° davanti** o **45° dietro**. Il pulsante con le due frecce specchia la guida.
+Puoi aprire le guide anche senza caricare un video. Scegli il colpo, avvia la demo e prova la pausa automatica all’impatto. Usa **Ruota 3D** o seleziona una vista. Il pulsante con le due frecce specchia la guida. Per il 3D serve WebGL 2.
 
 La ricerca filtra in locale 15 video di professionisti, con il canale e un dettaglio da osservare. Per trovare altri esempi, scrivi un nome o un colpo e premi **Cerca su YouTube**. Senza testo cerchi il gesto selezionato al rallentatore. La disponibilità dei filmati dipende dai canali che li pubblicano.
 
 ### Privacy
 
-L’elaborazione avviene sul dispositivo. L’app non richiede account, non conserva uno storico e non invia la ripresa a un server. Chiudendo il video perdi l’analisi. L’APK non richiede il permesso Internet. Solo i collegamenti scelti da te aprono YouTube nel browser o nell’app esterna e richiedono rete. Se usi **Cerca su YouTube**, la ricerca visualizzata viene trasmessa a YouTube.
+L’elaborazione avviene sul dispositivo. L’app non richiede account, non conserva uno storico e non invia la ripresa a un server. Chiudendo il video perdi l’analisi. GitHub ospita la web app e gli aggiornamenti. L’APK richiede Internet per gli aggiornamenti e i filmati online. Scegliendo **Campioni** carichi il player di YouTube, che riceve l’ID del filmato e i comandi di riproduzione. **Cerca su YouTube** invia la ricerca visualizzata. Questi servizi possono ricevere indirizzo IP e dati tecnici del browser.
 
 ### Riferimenti e licenze
 
