@@ -30,7 +30,7 @@ Il tuo gesto è **A**. Tocca **Campioni** per affiancargli uno dei 15 filmati o 
 
 ### Esercizi
 
-Apri **Esercizi in campo e a casa** dalla home o dalla fase che stai rivedendo. Scegli il colpo, il luogo e l’esercizio. Tocca i tre passaggi per vedere lo schema sul campo o la posizione 3D. Le ripetizioni sono proposte indicative. Parti lentamente, lascia spazio libero e interrompi in caso di dolore.
+Apri **Esercizi in campo e a casa** dalla home o dalla fase che stai rivedendo. Trovi 11 proposte in campo e 9 a casa, divise per fondamentale. Tocca i tre passaggi per vedere lo schema sul campo o la posizione 3D. A casa puoi premere **Mostra il gesto a vuoto** e **Specchia**. In **Due altezze** passa da **Fianco** a **Petto** per confrontare le due quote. Le ripetizioni sono indicative. Parti lentamente, lascia spazio libero e interrompi in caso di dolore.
 
 ### Come interpretare il risultato
 
