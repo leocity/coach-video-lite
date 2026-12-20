@@ -1,4 +1,4 @@
-const cacheName='coach-video-lite-38d983bcdb68806',files=["index.html","manifest.webmanifest","icon-192.png","icon-512.png","assets/index-BNH3wbQD.css","assets/index-DJS1JBZD.js","assets/inter-latin-wght-normal-B-_oQOMI.woff2","assets/palla-DqskbZ3k.svg","assets/pose_landmarker_full-aY7wfCS8.task","assets/servizio-BKvzOMQs.webp","assets/vision_wasm_module_internal-UfujEv7M.wasm"];
+const cacheName='coach-video-lite-a1d6f9583fdc02a',files=["index.html","manifest.webmanifest","icon-192.png","icon-512.png","assets/index-BNH3wbQD.css","assets/index-g_SPkwmp.js","assets/inter-latin-wght-normal-B-_oQOMI.woff2","assets/palla-DqskbZ3k.svg","assets/pose_landmarker_full-aY7wfCS8.task","assets/servizio-BKvzOMQs.webp","assets/vision_wasm_module_internal-UfujEv7M.wasm"];
 // Only cache the static release. Neither movies nor the embedded player enter this cache.
 const base=self.registration.scope
 const assets=files.map(file=>new URL(file,base).href)
