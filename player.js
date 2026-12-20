@@ -26,7 +26,11 @@ if(/^[\w-]{11}$/.test(id)&&parent!==window){
       if(!d||d.film!==id)return
       if(d.cmd==='pause')command('pauseVideo')
       if(d.cmd==='play')command('playVideo')
-      if(d.cmd==='seek'&&Number.isFinite(d.time)&&d.time>=0&&d.time<86400)command('seekTo',d.time,true)
+      if(d.cmd==='rate'&&[.25,.5,.75,1,1.25,1.5,2].includes(d.time))command('setPlaybackRate',d.time)
+      if(d.cmd==='seek'&&Number.isFinite(d.time)&&d.time>=0&&d.time<86400){
+        command('seekTo',d.time,true)
+        if(d.paused)command('pauseVideo')
+      }
       return
     }
     if(e.origin!==host||e.source!==frame.contentWindow||typeof e.data!=='string')return
